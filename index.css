@@ -1,0 +1,159 @@
+.container{
+    background-image:url('chilllyimg.jpg');
+   background-size:cover;
+   background-position:center; 
+height:97vh;
+}
+header{
+    color:goldenrod;
+    display:flex;
+}
+header .hone{
+    flex:3;
+    font-size: 30px;
+    font-weight: bold;
+    font-style: italic;
+    font-stretch: condensed;
+}
+header .htwo{
+    flex:1;
+    font-size: 18px;
+    font-weight: bold;
+    
+}
+.hthree{
+    min-width: 574;
+}
+header div{
+padding:10px;
+}
+
+header i{
+    padding-right:2px;
+}
+
+
+section{
+    display:flex;
+    flex-direction:column;
+    padding:20px;
+    margin-top:70px;
+    margin-left:100px;
+}
+section h1{
+color:red;
+}
+.sec1{
+    color:goldenrod
+}
+.sec2{
+    color:white;
+}
+button{
+    padding:8px;
+    border-radius:10px;
+    background-color:rgb(10, 157, 108);
+    width:30%;
+    color:white;
+}
+
+.main{
+    background:linear-gradient(to right, rgb(113, 110, 110),rgb(52, 48, 48));
+    color:white;
+    display:grid;
+    /* grid-template-columns:1fr 1fr 1fr; */
+   grid-template-columns: repeat(auto-fit,minmax(240px,1fr));
+    padding:8px;
+gap:10px;
+}
+.starters{
+    display:flex;
+    justify-content: center;
+}
+.maincourse{
+        display:flex;
+    justify-content: center;
+}
+.chats{
+        display:flex;
+    justify-content: center;
+}
+tr th{
+    color:rgb(72, 151, 72);
+ font-size:1.5rem;
+ padding-left:55px;
+ padding-bottom:10px;
+}
+.menu{
+    color: rgb(72, 196, 72);
+    display:flex;
+    justify-content: center;
+    align-items:center;
+ }
+ 
+ .Locationcontainer{
+      background:linear-gradient(to right, rgb(113, 110, 110),rgb(52, 48, 48));
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(240px,1fr));
+    }
+ .Locationcontainer h2{
+    margin:0px auto 0px;
+    color: orangered;
+    padding:10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+ }
+
+
+.Annanagar{
+display:flex;
+justify-content: center;
+align-items: center;
+}
+.Velacherry{
+display: flex;
+justify-content: center;
+align-items: center;
+}
+.Tambaram{
+display:flex;
+justify-content: center;
+align-items: center;
+}
+.Annanagar h3{
+    color:rgb(72, 190, 72);
+    padding:20px;
+    flex: 1;
+    text-align: center;
+}
+.Velacherry h3{
+color:rgb(72, 190, 72);
+    padding:20px;
+    flex:1;
+    text-align: center;
+}
+
+.Tambaram h3{
+    color:rgb(72, 190, 72);
+    padding:20px;
+    flex:1;
+     text-align: center;
+     margin-left:10px;
+}
+
+.Annanagar p{
+    color:white;
+    flex:1;
+}
+
+.Velacherry p{
+    color:white;
+    flex:1;
+}
+.Tambaram p{
+    color:white;
+    flex:1;
+}
+
+
